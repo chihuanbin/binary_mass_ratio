@@ -36,4 +36,4 @@ All scientific experiments use the same frozen `calibration_200k.npz`. Seeds are
 
 The final GitHub version is `v1.0.0-pasp-final` at https://github.com/chihuanbin/binary_mass_ratio/releases/tag/v1.0.0-pasp-final . Its exact code commit, publication date, asset hashes and public verification evidence are recorded in `provenance/public_release.json` and the release audit. The existing two repository ZIPs remain historical files.
 
-Zenodo archiving and DOI assignment were explicitly deferred by the author during this final release patch. No Zenodo DOI is asserted. The source and manuscript use real GitHub version identifiers; the final release audit records the remaining original DOI acceptance condition.
+
