@@ -8,4 +8,4 @@ The final release is scientifically conditional on this finite CMD response. Pub
 
 ## Final release patch
 
-Historical interval widths are archived aggregate summaries. The observed-data likelihood audit replays 41,540 retained fits with zero random draws and finds zero numerical-tolerance violations. Numerical convergence is not asserted. The final version is distributed at https://github.com/chihuanbin/binary_mass_ratio/releases/tag/v1.0.0-pasp-final . Zenodo was explicitly deferred by the author; no archival DOI or licence is invented.
+Historical interval widths are archived aggregate summaries. The observed-data likelihood audit replays 41,540 retained fits with zero random draws and finds zero numerical-tolerance violations.  The final version is distributed at https://github.com/chihuanbin/binary_mass_ratio/releases/tag/v1.0.0-pasp-final . 
